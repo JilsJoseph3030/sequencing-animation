@@ -1,0 +1,46 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: radial-gradient(circle at center, #1e3c72, #2a5298);
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.shape {
+  width: 150px;
+  height: 150px;
+  background: coral;
+  transition: all 1s ease;
+  border-radius: 50%;
+  box-shadow: 0 0 40px rgba(255,255,255,0.6);
+}
+
+/* Morph states */
+.circle   { border-radius: 50%; background: #ff4081; }
+.square   { border-radius: 0; background: limegreen; }
+.triangle { background: gold; clip-path: polygon(50% 0%, 0% 100%, 100% 100%); }
+
+/* Motion states */
+.move-right { transform: translateX(300px); }
+.move-down  { transform: translateY(200px); }
+.rotate     { transform: rotate(360deg); }
+.scale-up   { transform: scale(1.5); }
+.swirl      { transform: translateX(200px) translateY(-150px) rotate(720deg) scale(0.8); }
+.fade-out   { opacity: 0; }
+
+button {
+  padding: 12px 24px;
+  font-size: 18px;
+  background: #ff4081;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  margin-top: 20px;
+  box-shadow: 0 0 20px #ff4081;
+}
+button:hover { background: #e91e63; }
